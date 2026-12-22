@@ -99,7 +99,7 @@ Chỉ BTXRD có center thật; FracAtlas/MURA là giải phẫu, GRAZ là tuổi
 [Trực quan Hướng 3](https://share.gemini.google/VDAk7qStYpl5)
 
 ### Notebook đã chạy
-- v18 fix2 `hire-bone-v18-direction3-explanation-reliability.ipynb` (split seed 2053, 4 dataset): 16/16 code cells, 0 lỗi mềm, extraction xong 9,48h T4, slim zip 54 file khớp notebook; review `thesis-results-v18-fix2-review.md`. Fix1 crash muộn do empty-mask NaN, fix2 đã sửa; không rerun chase Holm.
+- [hire-bone-v18-direction3-explanation-reliability.ipynb](working_direction/d_C/hire-bone-v18-d3-explanation-reliability%20(1).ipynb) (split seed 2053, 4 dataset): 16/16 code cells, 0 lỗi mềm, extraction xong 9,48h T4, slim zip 54 file khớp notebook
 
 ### Method
 LoRA ensemble evidence map; reliability model dự đoán pointing-hit từ peak/concentration/entropy/head-agreement, selective display coverage mục tiêu 0,5 (ngưỡng val_cal) so display-all và peak-only, Holm 3 task có mask, KEEP ≥2/3. Kèm faithfulness masking logit có control center/random/low, stability/perturbation, weight routing nhẹ, MURA weakly-supervised attention (không mask, ngoài Holm chính).
